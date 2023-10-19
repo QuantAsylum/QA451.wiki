@@ -5,5 +5,13 @@ The QA451 is a companion product for the QA40x series of audio analyzers. Combin
 
 When the QA451 application is installed, the HELP menu will launch the PDF. There is a section in the manual explaining how to create a test plan that can test up to 300W for short periods (0.4 seconds) while maintaining an average dissipation of 5W.
 
+## Downloading the Application
+The application can be downloaded from Github, and the latest releases are located [HERE](https://github.com/QuantAsylum/QA451/releases)
+
+With the app installed, the manual can be opened from the HELP menu shown below:
+
+![image](https://github.com/QuantAsylum/QA451/assets/27789827/4ac80d13-3cc1-41aa-86d1-0f03b69cf65f)
+
+
 
 
